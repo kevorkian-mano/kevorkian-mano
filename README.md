@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://github.com/kevorkian-mano">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=6E87F0&center=true&vCenter=true&width=720&lines=Full-stack+systems+%E2%80%A2+cloud-native+apps+%E2%80%A2+AI+tools;Managed+Services+%26+AI+Intern+%40+PwC+ETIC;Thesis%3A+60%2C129+repos+mined+for+AI+coding+agents;7+microservices%2C+6+Kafka+streams%2C+1+matching+engine;Ship+it%2C+then+measure+it." alt="Typing intro">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=3200&pause=900&color=6E87F0&center=true&vCenter=true&width=720&lines=Full-stack+systems+%E2%80%A2+cloud-native+apps+%E2%80%A2+AI+tools;Thesis%3A+60%2C129+repos+mined+for+AI+coding+agents;7+microservices%2C+6+Kafka+streams%2C+1+matching+engine;Ship+it%2C+then+measure+it." alt="Typing intro">
   </a>
 </p>
 
