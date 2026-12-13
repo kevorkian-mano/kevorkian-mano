@@ -1,7 +1,7 @@
 <!-- ───────────────────────────── HERO ───────────────────────────── -->
 <p align="center">
   <a href="https://kevorkian-mano.github.io/portfolio-personal/">
-    <img src="assets/hero.png" alt="Manuel Kevorkian, Software Engineer, Cairo, Egypt" width="100%">
+    <img src="assets/hero1.png" alt="Manuel Kevorkian, Software Engineer, Cairo, Egypt" width="100%">
   </a>
 </p>
 
